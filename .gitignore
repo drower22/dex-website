@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+.next/
+dist/
+out/
+*.log
+
+# Partners landing
+partners-landing/node_modules/
+partners-landing/.next/
+partners-landing/dist/
+partners-landing/out/
