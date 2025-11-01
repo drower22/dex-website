@@ -4,36 +4,36 @@ import AccordionItem from './AccordionItem';
 
 const faqData = [
   {
-    question: 'O Dex é algum tipo de robô?',
-    answer: 'Pode me chamar de sua raposa analista! Uso inteligência artificial para processar seus dados, mas com o cuidado e a perspicácia que só o Dex tem.'
+    question: 'O Dex é seguro? É homologado pelo iFood?',
+    answer: 'Sim! O Dex possui integração oficial e homologada pelo iFood. Usamos conexão criptografada e seguimos todos os protocolos de segurança exigidos. Seus dados são processados com total segurança e privacidade.'
   },
   {
-    question: 'O que o Dex mostra no resumo financeiro?',
-    answer: 'Mostro tudo que o iFood repassou, descontos cobrados, pedidos cancelados e taxas. Você finalmente entende quanto entrou limpo — e com outras informações consigo até estimar seu lucro.'
+    question: 'Como funciona a conexão com o iFood?',
+    answer: 'Simples e rápido! Você faz login seguro em 1 minuto através da nossa integração oficial. Não precisa instalar nada, não precisa enviar planilhas. Tudo é automático e seguro.'
   },
   {
-    question: 'Meus dados financeiros estão seguros?',
-    answer: 'Totalmente. Seus dados são processados e armazenados com segurança. A privacidade e proteção do seu negócio são minha prioridade máxima.'
+    question: 'O que é a conferência humana?',
+    answer: 'Além da análise automática diária, quando o Dex identifica alguma divergência nos dados do iFood, um especialista humano revisa manualmente e escreve um texto de moderação pronto para você copiar e colar no suporte do iFood.'
   },
   {
-    question: 'Preciso instalar algum aplicativo ou programa?',
-    answer: 'Não, e essa é a mágica! Tudo acontece pelo WhatsApp. Você só precisa me mandar a planilha do iFood por lá e pronto: o resumo chega no mesmo número. Simples assim.'
+    question: 'Como recebo meu resumo financeiro?',
+    answer: 'Você recebe tudo direto no WhatsApp, todos os dias. O resumo inclui: vendas, taxas, cupons, repasse previsto e alertas importantes. Simples, rápido e sem planilhas.'
   },
   {
-    question: 'Precisa ser o dono para enviar a planilha?',
-    answer: 'Nada disso! Pode ser um funcionário de confiança, usando outro celular. Eu faço a análise do mesmo jeito e envio o resumo direto pro número do dono.'
+    question: 'Preciso instalar algum aplicativo?',
+    answer: 'Não! Tudo funciona pelo WhatsApp. Você conecta seu iFood uma única vez e pronto: recebe seu resumo diário automaticamente no WhatsApp.'
+  },
+  {
+    question: 'Meus dados ficam seguros?',
+    answer: 'Totalmente. Usamos criptografia de ponta a ponta, integração oficial homologada pelo iFood e seguimos as melhores práticas de segurança. Seus dados nunca são compartilhados com terceiros.'
   },
   {
     question: 'Funciona para mais de uma loja?',
-    answer: 'Sim! O Dex foi feito para quem tem uma ou várias lojas. É só mandar as planilhas separadas e eu te entrego o resumo individual de cada unidade.'
-  },
-  {
-    question: 'Tenho que enviar a planilha todo dia?',
-    answer: 'Não! Você decide a frequência: pode ser diária, semanal ou quando quiser revisar os números. Eu tô sempre pronto pra analisar.'
+    answer: 'Sim! O Dex foi feito para quem tem uma ou várias lojas. Você recebe o resumo individual de cada unidade, tudo organizado no WhatsApp.'
   },
   {
     question: 'Posso cancelar quando quiser?',
-    answer: 'Claro! Aqui é liberdade total. Sem letras miúdas, sem burocracia. Você pode testar e ficar só se fizer sentido pra você.'
+    answer: 'Claro! Sem burocracia, sem multas. Você pode testar 7 dias grátis e cancelar quando quiser. Liberdade total.'
   }
 ];
 

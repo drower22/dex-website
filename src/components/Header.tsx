@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
+import ConnectModal from './ConnectModal';
 
 const navLinks = [
   { name: 'Início', href: '#inicio' },
@@ -15,6 +16,7 @@ const navLinks = [
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isConnectOpen, setIsConnectOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -35,6 +37,8 @@ const Header = () => {
       transition={{ duration: 0.5, ease: 'easeOut' }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Modal de conexão */}
+        <ConnectModal isOpen={isConnectOpen} onClose={() => setIsConnectOpen(false)} />
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
@@ -52,17 +56,15 @@ const Header = () => {
 
           {/* Desktop CTA */}
           <div className="hidden md:block">
-            <motion.a 
-              href={whatsappUrl} 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="inline-block bg-brand-yellow-solar text-brand-purple-dark font-bold py-2 px-5 rounded-lg text-sm"
+            <motion.button 
+              onClick={() => setIsConnectOpen(true)}
+              className="inline-block bg-brand-yellow-solar text-brand-purple-dark font-bold py-2.5 px-6 rounded-full text-sm shadow-md shadow-brand-yellow-solar/30 ring-2 ring-brand-yellow-solar"
               whileHover={{ scale: 1.05, filter: 'brightness(1.1)' }}
               whileTap={{ scale: 0.95 }}
               transition={{ type: 'spring', stiffness: 400, damping: 17 }}
             >
-              Começar Agora
-            </motion.a>
+              Começar agora
+            </motion.button>
           </div>
 
           {/* Mobile Menu Button */}

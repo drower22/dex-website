@@ -4,10 +4,11 @@ import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 
 const features = [
-  'Resumo diário, direto no WhatsApp',
-  'Previsão semanal de repasses',
-  'Guarda todo o histórico de vendas',
-  'Cálculo para te ajudar a ajustar a precificação',
+  'Conexão segura e oficial com iFood',
+  'Resumo diário no WhatsApp',
+  'Inteligência + Conferência humana',
+  'Texto de moderação pronto para copiar e colar',
+  'Previsão de repasse e alertas',
 ];
 
 const Pricing = () => {
@@ -23,7 +24,7 @@ const Pricing = () => {
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
         >
-          Um plano simples, <span className="text-brand-yellow-solar">um lucro gigante</span>.
+          Plano completo, <span className="text-brand-yellow-solar">teste 7 dias grátis</span>
         </motion.h2>
         <motion.p 
           className="text-lg text-brand-gray-lilac max-w-xl mx-auto mb-12"
@@ -32,7 +33,7 @@ const Pricing = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
           viewport={{ once: true }}
         >
-          Sem pegadinhas, sem taxas escondidas. Apenas clareza financeira para o seu restaurante decolar.
+          Resumo diário no WhatsApp. Conferência humana. Texto de moderação pronto.
         </motion.p>
 
         <motion.div 

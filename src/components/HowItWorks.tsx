@@ -6,18 +6,18 @@ import { Upload, BrainCircuit, BarChart3 } from 'lucide-react';
 const steps = [
   {
     icon: Upload,
-    title: '1. Envie seu relatório iFood',
-    description: 'Exporte o relatório de vendas do seu painel iFood e envie para o nosso WhatsApp. É simples e rápido.',
+    title: '1. Conecte seu iFood em 1 minuto',
+    description: 'Login seguro e criptografado. Integração oficial homologada pelo iFood.',
   },
   {
     icon: BrainCircuit,
-    title: '2. Deixe a mágica acontecer',
-    description: 'Nossa inteligência processa tudo: vendas, taxas, promoções e cancelamentos em segundos.',
+    title: '2. Inteligência + Conferência Humana',
+    description: 'Resumo diário automático. Se o Dex identificar divergência, um especialista revisa e escreve o texto de moderação pronto para você copiar e colar no suporte iFood.',
   },
   {
     icon: BarChart3,
-    title: '3. Receba seu lucro real',
-    description: 'Você recebe um resumo direto ao ponto, com seu lucro líquido e dicas para lucrar ainda mais.',
+    title: '3. Resumo no WhatsApp',
+    description: 'Receba tudo no WhatsApp: lucro líquido, repasse previsto e alertas. Simples e rápido.',
   },
 ];
 
@@ -27,10 +27,10 @@ const HowItWorks = () => {
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="font-sora text-3xl md:text-4xl font-bold text-white mb-4">
-            Como o <span className="text-brand-yellow-solar">Dex</span> transforma dados em lucro?
+            Como funciona o <span className="text-brand-yellow-solar">Dex</span>?
           </h2>
           <p className="text-lg text-brand-gray-lilac max-w-2xl mx-auto">
-            Em apenas três passos, você sai de uma planilha complexa para uma decisão inteligente.
+            Resumo diário no WhatsApp. Conferência humana quando necessário. Mensagem pronta para moderação.
           </p>
         </div>
 
@@ -46,7 +46,7 @@ const HowItWorks = () => {
               const Icon = step.icon;
               return (
                 <div key={index} className="flex items-start gap-5">
-                  <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 bg-brand-purple-light/20 rounded-full shadow-lg">
+                  <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 bg-brand-purple-light/20 rounded-full shadow-lg ring-2 ring-brand-yellow-solar/60">
                     <Icon className="w-6 h-6 text-brand-yellow-solar" />
                   </div>
                   <div>

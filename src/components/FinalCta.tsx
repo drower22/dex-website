@@ -18,8 +18,8 @@ const FinalCta = () => {
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
-          <h2 className="font-sora text-4xl md:text-5xl font-bold text-white mb-5">Transforme dados em <span className="text-brand-yellow-solar">lucro</span>.</h2>
-          <p className="text-lg text-brand-gray-lilac mb-10 max-w-xl mx-auto">Pare de adivinhar. Comece a agir com a certeza que o <span className="font-bold text-white">Dex</span> te dá. <br/>Teste grátis e veja a diferença no seu caixa.</p>
+          <h2 className="font-sora text-4xl md:text-5xl font-extrabold text-white mb-5">Resumo iFood <span className="text-brand-yellow-solar">direto no WhatsApp</span></h2>
+          <p className="text-lg text-brand-gray-lilac mb-10 max-w-xl mx-auto">Fácil e simples. Resumo diário. Conferência humana. Texto de moderação pronto. <br/>Teste grátis por 7 dias.</p>
           
           <motion.a
             href={whatsappUrl}

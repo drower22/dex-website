@@ -6,18 +6,18 @@ import Image from 'next/image';
 const benefits = [
   {
     icon: '/lightbulb.svg',
-    title: 'Informações claras',
-    description: 'Saiba seu desconto real todos os dias. Sem surpresas, sem achismos.',
+    title: 'Conexão segura com iFood',
+    description: 'Integração oficial e criptografada. Login em 1 minuto, sem complicação.',
   },
   {
     icon: '/tags.svg',
-    title: 'Custos na Lupa',
-    description: 'Entenda cada taxa e o impacto das entregas grátis no seu bolso.',
+    title: 'Inteligência + Conferência Humana',
+    description: 'Resumo automático diário. Se houver divergência, um especialista revisa e gera texto pronto para o suporte iFood.',
   },
   {
     icon: '/clock.svg',
-    title: 'Tempo é Dinheiro',
-    description: 'Troque horas de planilhas por segundos com o Dex. Foque no seu negócio.',
+    title: 'Tudo no WhatsApp',
+    description: 'Resumo financeiro diário direto no WhatsApp. Sem planilhas, sem cálculos manuais.',
   },
 ];
 
@@ -45,7 +45,7 @@ const Benefits = () => {
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
         >
-          Por que seu iFood precisa do <span className="text-brand-yellow-solar">Dex</span>?
+          Por que escolher o <span className="text-brand-yellow-solar">Dex</span>?
         </motion.h2>
         <motion.p 
           className="text-lg text-brand-gray-lilac max-w-2xl mx-auto mb-16"
@@ -54,7 +54,7 @@ const Benefits = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
           viewport={{ once: true }}
         >
-          Simplificamos a gestão para você focar no que realmente importa: seus pedidos e seus clientes.
+          Resumo diário no WhatsApp. Conferência humana. Texto de moderação pronto quando necessário.
         </motion.p>
         <motion.div 
           className="grid grid-cols-1 md:grid-cols-3 gap-8"
@@ -66,7 +66,7 @@ const Benefits = () => {
           {benefits.map((benefit, index) => (
             <motion.div 
               key={index} 
-              className="bg-white p-8 rounded-2xl shadow-lg text-left border border-gray-200/80"
+              className="bg-white p-8 rounded-2xl shadow-lg text-left border-2 border-brand-yellow-solar/40 hover:border-brand-yellow-solar transition-colors"
               variants={itemVariants}
             >
               <div className="flex items-center justify-center w-14 h-14 bg-gradient-to-br from-brand-purple-light to-brand-purple-dark rounded-xl mb-6 shadow-md">
